@@ -122,7 +122,10 @@
       ],
       "description": "Command-line client for the Fast Window dev console",
       "id": "fw-dev",
-      "name": "fw-dev v0.1.1"
+      "name": "fw-dev v0.1.1",
+      "tag": "fw-dev-v0.1.1",
+      "version": "0.1.1",
+      "updatedAt": "2026-12-04T15:20:00.0000000Z"
     }
   ],
   "version": 1
