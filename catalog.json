@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:02:19.7154271Z",
+  "generatedAt": "2026-12-04T22:02:33.8097538Z",
   "tools": [
     {
       "assets": [
@@ -168,6 +168,34 @@
       "tag": "fw-dev-v0.1.2",
       "updatedAt": "2026-12-04T22:01:19.8337305Z",
       "version": "0.1.2"
+    },
+    {
+      "assets": [
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.0/fw-release-protocol-v0.1.0-windows-x86_64.zip",
+          "name": "fw-release-protocol-v0.1.0-windows-x86_64.zip",
+          "sha256": "c2a4da01cdef10eb17c17dfb963d12a148efd8d5d7852f5a304fce22b06f8fee",
+          "sizeBytes": 903127
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.0/fw-release-protocol.exe",
+          "name": "fw-release-protocol.exe",
+          "sha256": "e9743d1bfc015e359bf18b08ce17c542a0fdb055692f20d134c335459caebe6c",
+          "sizeBytes": 2143744
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "sha256": "e0000b0203e2c029586335e27a911a7c3575dfb0c08a83f37555171bf57d5dce",
+          "sizeBytes": 202
+        }
+      ],
+      "description": "FastWindow 应用商店发布协议工具：打包、离线校验、依赖一致性检查与发布事务编排",
+      "id": "fw-release-protocol",
+      "name": "fw-release-protocol v0.1.0",
+      "tag": "fw-release-protocol-v0.1.0",
+      "updatedAt": "2026-12-04T22:02:33.8097538Z",
+      "version": "0.1.0"
     }
   ],
   "version": 1
