@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:01:19.8337305Z",
+  "generatedAt": "2026-12-04T22:01:33.9476773Z",
   "tools": [
     {
       "assets": [
@@ -28,6 +28,34 @@
       "tag": "eucli-cf-v0.5.2",
       "updatedAt": "2026-12-04T22:01:02.7552576Z",
       "version": "0.5.2"
+    },
+    {
+      "assets": [
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.0/eucli-dw-v0.1.0-windows-x86_64.zip",
+          "name": "eucli-dw-v0.1.0-windows-x86_64.zip",
+          "sha256": "26dc056a3fa84ce4c4ca198db7daf4519bd248ac054d46170f54be89b5bd504e",
+          "sizeBytes": 3070516
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.0/eucli-dw.exe",
+          "name": "eucli-dw.exe",
+          "sha256": "4e7a2be995e054543c84724fa03f1b5863a3f8dc3a40b96c73ebc85887eac33a",
+          "sizeBytes": 7250432
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-dw-v0.1.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "sha256": "13cad376bbb2a7d37c94413947b6ec44ca6525cdc3c6fb0b9932e245c72cc94f",
+          "sizeBytes": 180
+        }
+      ],
+      "description": "Eucli Deep Wiki 参考仓库命令行查询与管理工具",
+      "id": "eucli-dw",
+      "name": "eucli-dw v0.1.0",
+      "tag": "eucli-dw-v0.1.0",
+      "updatedAt": "2026-12-04T22:01:33.9476773Z",
+      "version": "0.1.0"
     },
     {
       "assets": [
