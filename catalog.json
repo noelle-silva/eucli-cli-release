@@ -1,19 +1,33 @@
 {
-  "generatedAt": "2026-12-04T21:15:37.5540561Z",
+  "generatedAt": "2026-12-04T22:01:02.7552576Z",
   "tools": [
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-cf-v0.5.1/eucli-cf.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-cf-v0.5.2/eucli-cf-v0.5.2-windows-x86_64.zip",
+          "name": "eucli-cf-v0.5.2-windows-x86_64.zip",
+          "sha256": "8eb97ae611062397402a81674d7fea86506ad6d4bdd954edeaeecaab34d09569",
+          "sizeBytes": 3193745
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-cf-v0.5.2/eucli-cf.exe",
           "name": "eucli-cf.exe",
-          "sha256": "f770dff6ca5840266023f4e6fd31dd3183c0abc6d002a62d9945771493bc9f01"
+          "sha256": "8d4af5c5389d9e3728f60781ce395e42921201d9be98edf2bb9109baa7f1f3de",
+          "sizeBytes": 7638528
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-cf-v0.5.2/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "sha256": "e771ad8c6c75ee415f613a5497373a825947f5184a62083c1c710a19709e6eb3",
+          "sizeBytes": 180
         }
       ],
       "description": "eucli-code-factory 的命令行客户端：开分支、端口、PR 看板、指南与体系反馈",
       "id": "eucli-cf",
-      "name": "eucli-cf v0.5.1",
-      "tag": "eucli-cf-v0.5.1",
-      "version": "0.5.1"
+      "name": "eucli-cf v0.5.2",
+      "tag": "eucli-cf-v0.5.2",
+      "updatedAt": "2026-12-04T22:01:02.7552576Z",
+      "version": "0.5.2"
     },
     {
       "assets": [
@@ -124,8 +138,8 @@
       "id": "fw-dev",
       "name": "fw-dev v0.1.1",
       "tag": "fw-dev-v0.1.1",
-      "version": "0.1.1",
-      "updatedAt": "2026-12-04T15:20:00.0000000Z"
+      "updatedAt": "2026-12-04T15:20:00.0000000Z",
+      "version": "0.1.1"
     }
   ],
   "version": 1
