@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:02:03.4748056Z",
+  "generatedAt": "2026-12-04T22:02:19.7154271Z",
   "tools": [
     {
       "assets": [
@@ -116,30 +116,30 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.0/eucli-run-v0.1.0-windows-x86_64.zip",
-          "name": "eucli-run-v0.1.0-windows-x86_64.zip",
-          "sha256": "5cadb2e07b06a2f07baae6f5f6857bf704f0d9c717454aa793e8d4113d7e66f8",
-          "sizeBytes": 464150
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.1/eucli-run-v0.1.1-windows-x86_64.zip",
+          "name": "eucli-run-v0.1.1-windows-x86_64.zip",
+          "sha256": "d6c15f154925d518c6d31bcc394101eae4f686dc4275a960e8f7857ff75b1220",
+          "sizeBytes": 440496
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.0/eucli-run.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.1/eucli-run.exe",
           "name": "eucli-run.exe",
-          "sha256": "7f842b4fc8323c6e57a12c3f568a6422f45531e972fc099d073ba2b628de3392",
-          "sizeBytes": 1118720
+          "sha256": "a21ea2f3cf94f13ba36cdd0db3e2ed31790deb56691e79fe2a5a59cd2191311b",
+          "sizeBytes": 1056768
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.0/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-run-v0.1.1/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "55896bee6abaf9cad374eb1b1d41671786f375767b5228ef0987e05934817946",
+          "sha256": "76e03bccda0e9367ecb722bf6fd9e5ac79700b045c87c3e6049772039f9f69e3",
           "sizeBytes": 182
         }
       ],
-      "description": "Generic repository-agnostic and location-agnostic command dispatcher",
+      "description": "Repository-agnostic, location-agnostic repository registration and command dispatch CLI",
       "id": "eucli-run",
-      "name": "eucli-run v0.1.0",
-      "tag": "eucli-run-v0.1.0",
-      "updatedAt": "2026-11-27T12:26:47.7305415Z",
-      "version": "0.1.0"
+      "name": "eucli-run v0.1.1",
+      "tag": "eucli-run-v0.1.1",
+      "updatedAt": "2026-12-04T22:02:19.7154271Z",
+      "version": "0.1.1"
     },
     {
       "assets": [
