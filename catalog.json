@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:02:33.8097538Z",
+  "generatedAt": "2026-12-04T22:02:49.3047906Z",
   "tools": [
     {
       "assets": [
@@ -28,6 +28,34 @@
       "tag": "eucli-cf-v0.5.2",
       "updatedAt": "2026-12-04T22:01:02.7552576Z",
       "version": "0.5.2"
+    },
+    {
+      "assets": [
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-cli-release-protocol-v0.1.0/eucli-cli-release-protocol-v0.1.0-windows-x86_64.zip",
+          "name": "eucli-cli-release-protocol-v0.1.0-windows-x86_64.zip",
+          "sha256": "fa6ae9ef46705cfae11a4820874f8d303f728e68be24c51eea39f9ccdda37a0d",
+          "sizeBytes": 850016
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-cli-release-protocol-v0.1.0/eucli-cli-release-protocol.exe",
+          "name": "eucli-cli-release-protocol.exe",
+          "sha256": "1e79a926da17b5b53c07656f49ba53722c8614b5875868a6b4a190903e88c51d",
+          "sizeBytes": 2025472
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-cli-release-protocol-v0.1.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "sha256": "2f03d1732afe01e2b485af06d0c8fca6f1c2c22a6592dff484ecbc63044d1d9b",
+          "sizeBytes": 216
+        }
+      ],
+      "description": "Eucli CLI 通道发布协议工具：统一三件套封装、离线校验与发布事务编排",
+      "id": "eucli-cli-release-protocol",
+      "name": "eucli-cli-release-protocol v0.1.0",
+      "tag": "eucli-cli-release-protocol-v0.1.0",
+      "updatedAt": "2026-12-04T22:02:49.3047906Z",
+      "version": "0.1.0"
     },
     {
       "assets": [
