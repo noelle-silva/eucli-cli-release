@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:02:49.3047906Z",
+  "generatedAt": "2026-12-04T23:49:25.3736658Z",
   "tools": [
     {
       "assets": [
@@ -223,6 +223,34 @@
       "name": "fw-release-protocol v0.1.0",
       "tag": "fw-release-protocol-v0.1.0",
       "updatedAt": "2026-12-04T22:02:33.8097538Z",
+      "version": "0.1.0"
+    },
+    {
+      "assets": [
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/hyp-cli-v0.1.0/hyp-cli-v0.1.0-windows-x86_64.zip",
+          "name": "hyp-cli-v0.1.0-windows-x86_64.zip",
+          "sha256": "41d42311851d178b41af6f8c7dcaa2a140541d4e73a6f3387de74e8911dd92e9",
+          "sizeBytes": 3126905
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/hyp-cli-v0.1.0/hyp.exe",
+          "name": "hyp.exe",
+          "sha256": "06a92b3feaa7a8b97b692d0fb637c7326e9b8ec5d1e5529e4dcff7fd4f59aeed",
+          "sizeBytes": 7501312
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/hyp-cli-v0.1.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "sha256": "a16e8dcced1f8bfefd4d04904163f6065f7b460ceba9f071a0dcebd30bacb144",
+          "sizeBytes": 174
+        }
+      ],
+      "description": "Unified read/write CLI for HyperCortex knowledge base",
+      "id": "hyp-cli",
+      "name": "hyp-cli v0.1.0",
+      "tag": "hyp-cli-v0.1.0",
+      "updatedAt": "2026-12-04T23:49:25.3736658Z",
       "version": "0.1.0"
     }
   ],
