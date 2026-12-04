@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-04T23:49:25.3736658Z",
+  "generatedAt": "2026-12-04T23:55:59.2157815Z",
   "tools": [
+    {
+      "assets": [
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/command-runner-cli-v0.1.0/command-runner-cli-v0.1.0-windows-x86_64.zip",
+          "name": "command-runner-cli-v0.1.0-windows-x86_64.zip",
+          "sha256": "3014c95d5ed721fa47d5db63d54c510a1730eae75db47852e11b61337899b156",
+          "sizeBytes": 2978178
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/command-runner-cli-v0.1.0/command-runner-cli.exe",
+          "name": "command-runner-cli.exe",
+          "sha256": "ca8036d616279c9adc197afb54ccc17b9a36091de6f96377ecbd3e26f5ac9d2c",
+          "sizeBytes": 7077376
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/command-runner-cli-v0.1.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "sha256": "10d25e28cc0e08614a1723228080c214eabd7d05a2ff908d165ed7dd566ef0c4",
+          "sizeBytes": 200
+        }
+      ],
+      "description": "Command Runner 独立外部控制命令行管理工具（管理仓库、命令、收藏夹与快捷运行配置）",
+      "id": "command-runner-cli",
+      "name": "command-runner-cli v0.1.0",
+      "tag": "command-runner-cli-v0.1.0",
+      "updatedAt": "2026-12-04T23:55:59.2157815Z",
+      "version": "0.1.0"
+    },
     {
       "assets": [
         {
