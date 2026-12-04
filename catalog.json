@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-03T07:42:36.7012813Z",
+  "generatedAt": "2026-12-04T10:06:25.9790128Z",
   "tools": [
+    {
+      "assets": [
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-cf-v0.4.0/eucli-cf.exe",
+          "name": "eucli-cf.exe",
+          "sha256": "6adef9549278855a376675234809f0a025cafd45107e8b93eb33e5cbed5ea35c"
+        }
+      ],
+      "description": "eucli-code-factory 的命令行客户端：开分支、端口、PR 看板、指南与体系反馈",
+      "id": "eucli-cf",
+      "name": "eucli-cf v0.4.0",
+      "tag": "eucli-cf-v0.4.0",
+      "version": "0.4.0"
+    },
     {
       "assets": [
         {
