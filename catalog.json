@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:52:12.9287052Z",
+  "generatedAt": "2026-12-04T21:15:37.5540561Z",
   "tools": [
     {
       "assets": [
@@ -102,30 +102,27 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-dev-v0.1.0/fw-dev-v0.1.0-windows-x86_64.zip",
-          "name": "fw-dev-v0.1.0-windows-x86_64.zip",
-          "sha256": "005e09d69510eeba8bd12a159b059efa1d218e65c80f9bff75d752ae18ccbbfc",
-          "sizeBytes": 538902
-        },
-        {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-dev-v0.1.0/fw-dev.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-dev-v0.1.1/fw-dev.exe",
           "name": "fw-dev.exe",
-          "sha256": "7d0e46af49693c92275d30d92ebe2e619ca66754e2ccdb9e7f2735e117fdd173",
-          "sizeBytes": 1227776
+          "sha256": "02bc6329604484ef1658d3094cc71013cc21ca6b3bee23eea1dcec03c73530e8",
+          "sizeBytes": 1206272
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-dev-v0.1.0/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-dev-v0.1.1/fw-dev-v0.1.1-win32-x64.zip",
+          "name": "fw-dev-v0.1.1-win32-x64.zip",
+          "sha256": "f71a18b9822e75c1dae759e2f6c3b75032ebecd1992156cc9f0c978bc1721d02",
+          "sizeBytes": 540811
+        },
+        {
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-dev-v0.1.1/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "3c8d7ec1932e3f0faef73698d07fc92e6ad648d4d5fe4eead0fc0dd500bd36c5",
-          "sizeBytes": 176
+          "sha256": "004e58aa1ea793c3bdc87cfa9dfa25ec38256b7143451a1f90008be391022434",
+          "sizeBytes": 171
         }
       ],
       "description": "Command-line client for the Fast Window dev console",
       "id": "fw-dev",
-      "name": "fw-dev v0.1.0",
-      "tag": "fw-dev-v0.1.0",
-      "updatedAt": "2026-12-03T07:42:36.7012813Z",
-      "version": "0.1.0"
+      "name": "fw-dev v0.1.1"
     }
   ],
   "version": 1
