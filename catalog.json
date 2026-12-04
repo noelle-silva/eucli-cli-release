@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:01:49.9852566Z",
+  "generatedAt": "2026-12-04T22:02:03.4748056Z",
   "tools": [
     {
       "assets": [
@@ -88,30 +88,30 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.0/eucli-release-v0.1.0-windows-x86_64.zip",
-          "name": "eucli-release-v0.1.0-windows-x86_64.zip",
-          "sha256": "50d472d025ec35afce74aa092fbbe58b199347180c7321ba7f3bf7fa76e52aa2",
-          "sizeBytes": 787461
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.1/eucli-release-v0.1.1-windows-x86_64.zip",
+          "name": "eucli-release-v0.1.1-windows-x86_64.zip",
+          "sha256": "5ceb56105ac7657024a1b0e226fc4e2be547b3dde00c7cb2c4a5eab43f18e66a",
+          "sizeBytes": 748451
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.0/eucli-release.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.1/eucli-release.exe",
           "name": "eucli-release.exe",
-          "sha256": "ba522f04c99d5b8b66bd47c6f5b5b68dcd87d18c84fdb75a4fe268c1fc845916",
-          "sizeBytes": 1955328
+          "sha256": "db0ab082e6d090645572de799116b865421b6bd92ecd568ca93d88f06ec9a1cd",
+          "sizeBytes": 1856000
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.0/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-release-v0.1.1/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "c2ef4bdb5c622ef3a93dc3e47ae23247176cebc7bfd348be52ee22c61b05729d",
+          "sha256": "99754a8dbcf1108724c64e12af2da4596d0099af14a305c9b1a00a6bee980638",
           "sizeBytes": 190
         }
       ],
       "description": "Generic transactional GitHub Release publisher and static JSON index maintainer",
       "id": "eucli-release",
-      "name": "eucli-release v0.1.0",
-      "tag": "eucli-release-v0.1.0",
-      "updatedAt": "2026-11-27T12:18:25.4020238Z",
-      "version": "0.1.0"
+      "name": "eucli-release v0.1.1",
+      "tag": "eucli-release-v0.1.1",
+      "updatedAt": "2026-12-04T22:02:03.4748056Z",
+      "version": "0.1.1"
     },
     {
       "assets": [
