@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:56:42.3790026Z",
+  "generatedAt": "2026-12-05T16:54:20.486217Z",
   "tools": [
     {
       "assets": [
@@ -88,30 +88,30 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-doc-manager-v0.1.0/eucli-doc-manager-v0.1.0-windows-x86_64.zip",
-          "name": "eucli-doc-manager-v0.1.0-windows-x86_64.zip",
-          "sha256": "83224c769538617393d44b29dfdb47859cecd24cb8531463fa199809abced7ff",
-          "sizeBytes": 1027651
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-doc-manager-v0.2.0/eucli-doc-manager-v0.2.0-windows-x86_64.zip",
+          "name": "eucli-doc-manager-v0.2.0-windows-x86_64.zip",
+          "sha256": "8e5e9c2c9afd80186c5b6cc6d49de09d114178f3cafd6254adba148adf25d377",
+          "sizeBytes": 1074848
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-doc-manager-v0.1.0/edm.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-doc-manager-v0.2.0/edm.exe",
           "name": "edm.exe",
-          "sha256": "adf55fb30914cbebdb786faff458c039c47c4a50345c10bf08afc6b839f0a460",
-          "sizeBytes": 2560000
+          "sha256": "95eb5869bd412ed2ae1a9684ad9512b6f40429299427b6896c23a008ba790cc4",
+          "sizeBytes": 2694656
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-doc-manager-v0.1.0/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/eucli-doc-manager-v0.2.0/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "91a998d8760853b310997450be09973c5de216f4abc448033e2a4e52ca96f10d",
+          "sha256": "5b3eef0a3bec8750af8667b813cebce8cc6b7366df6203e98bbd7786cc112b31",
           "sizeBytes": 184
         }
       ],
       "description": "Zero-pollution documentation health & Git dependency anchor checker (edm)",
       "id": "eucli-doc-manager",
-      "name": "eucli-doc-manager v0.1.0",
-      "tag": "eucli-doc-manager-v0.1.0",
-      "updatedAt": "2026-12-05T15:56:42.3790026Z",
-      "version": "0.1.0"
+      "name": "eucli-doc-manager v0.2.0",
+      "tag": "eucli-doc-manager-v0.2.0",
+      "updatedAt": "2026-12-05T16:54:20.486217Z",
+      "version": "0.2.0"
     },
     {
       "assets": [
