@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:55:59.2157815Z",
+  "generatedAt": "2026-12-05T00:16:10.1951309Z",
   "tools": [
     {
       "assets": [
@@ -228,30 +228,30 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.0/fw-release-protocol-v0.1.0-windows-x86_64.zip",
-          "name": "fw-release-protocol-v0.1.0-windows-x86_64.zip",
-          "sha256": "c2a4da01cdef10eb17c17dfb963d12a148efd8d5d7852f5a304fce22b06f8fee",
-          "sizeBytes": 903127
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.1/fw-release-protocol-v0.1.1-windows-x86_64.zip",
+          "name": "fw-release-protocol-v0.1.1-windows-x86_64.zip",
+          "sha256": "2ff01a93579d88289e01833156d4ffe8eec1c5aedcbc209a612999023f77ad80",
+          "sizeBytes": 904864
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.0/fw-release-protocol.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.1/fw-release-protocol.exe",
           "name": "fw-release-protocol.exe",
-          "sha256": "e9743d1bfc015e359bf18b08ce17c542a0fdb055692f20d134c335459caebe6c",
-          "sizeBytes": 2143744
+          "sha256": "759d25b4363b2cecc4ade62e28fc1f4c5c1b340759f2285f2b022c4781af70da",
+          "sizeBytes": 2145792
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.0/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/fw-release-protocol-v0.1.1/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "e0000b0203e2c029586335e27a911a7c3575dfb0c08a83f37555171bf57d5dce",
+          "sha256": "3a6527ffec3dce9249dba42e08ef27f7b5f1b9ceab4df3ad0017686eeab93da4",
           "sizeBytes": 202
         }
       ],
       "description": "FastWindow 应用商店发布协议工具：打包、离线校验、依赖一致性检查与发布事务编排",
       "id": "fw-release-protocol",
-      "name": "fw-release-protocol v0.1.0",
-      "tag": "fw-release-protocol-v0.1.0",
-      "updatedAt": "2026-12-04T22:02:33.8097538Z",
-      "version": "0.1.0"
+      "name": "fw-release-protocol v0.1.1",
+      "tag": "fw-release-protocol-v0.1.1",
+      "updatedAt": "2026-12-05T00:16:10.1951309Z",
+      "version": "0.1.1"
     },
     {
       "assets": [
