@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:59:14.1695909Z",
+  "generatedAt": "2026-12-05T08:43:20.219075Z",
   "tools": [
     {
       "assets": [
@@ -256,30 +256,30 @@
     {
       "assets": [
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/hyp-cli-v0.1.1/hyp-cli-v0.1.1-windows-x86_64.zip",
-          "name": "hyp-cli-v0.1.1-windows-x86_64.zip",
-          "sha256": "6c27d5c4be7a1bfdeb918b74069165dff85aa719ba345802800b01927fc9e2a7",
-          "sizeBytes": 3122891
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/hyp-cli-v0.2.0/hyp-cli-v0.2.0-windows-x86_64.zip",
+          "name": "hyp-cli-v0.2.0-windows-x86_64.zip",
+          "sha256": "19abb0876f422c2adc00a6d2cc5f25fe1e5a6c3f6499ade0bef30fc59b431696",
+          "sizeBytes": 6165243
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/hyp-cli-v0.1.1/hyp.exe",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/hyp-cli-v0.2.0/hyp.exe",
           "name": "hyp.exe",
-          "sha256": "ede4d1cfc6816b2000badbbc48a5b014467af95f411fa32979944078da897bc3",
-          "sizeBytes": 7492096
+          "sha256": "9fbec5be21f54af17c046ed448443f928483d196d21b212c94d92ffb7c1514bf",
+          "sizeBytes": 11148288
         },
         {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/hyp-cli-v0.1.1/SHA256SUMS.txt",
+          "downloadUrl": "https://github.com/noelle-silva/eucli-cli-release/releases/download/hyp-cli-v0.2.0/SHA256SUMS.txt",
           "name": "SHA256SUMS.txt",
-          "sha256": "5d73f6ba83badfa028964c239fdbd3ff792e1feaaf5d4d3da64cd1671add936a",
+          "sha256": "345a215ecdd3f9984dcbeae9f80e49e4186538aa8d8df7f66aae117316841ffc",
           "sizeBytes": 174
         }
       ],
       "description": "Unified read/write CLI for HyperCortex knowledge base",
       "id": "hyp-cli",
-      "name": "hyp-cli v0.1.1",
-      "tag": "hyp-cli-v0.1.1",
-      "updatedAt": "2026-12-05T00:59:14.1695909Z",
-      "version": "0.1.1"
+      "name": "hyp-cli v0.2.0",
+      "tag": "hyp-cli-v0.2.0",
+      "updatedAt": "2026-12-05T08:43:20.219075Z",
+      "version": "0.2.0"
     }
   ],
   "version": 1
